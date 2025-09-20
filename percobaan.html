@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <title>Tabel dengan CSS</title>
+  <style>
+    .table-wrap { overflow-x:auto; } /* membuat tabel bisa digeser di layar kecil */
+    table {
+      width:100%;
+      border-collapse: collapse;
+      font-family: Arial, sans-serif;
+    }
+    caption { text-align:left; font-weight: bold; margin-bottom: 8px; }
+    th, td {
+      padding: 8px 12px;
+      border: 1px solid #ccc;
+      text-align: left;
+    }
+    thead th {
+      background: #f4f4f4;
+    }
+    tbody tr:nth-child(even) {
+      background: #fbfbfb; /* stripe */
+    }
+  </style>
+</head>
+<body>
+  <div class="table-wrap">
+    <table>
+      <caption>Inventaris Perpustakaan</caption>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Judul</th>
+          <th>Penulis</th>
+          <th>Jumlah</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>Belajar HTML</td>
+          <td>E. Ghaffar</td>
+          <td>5</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Dasar CSS</td>
+          <td>S. Putri</td>
+          <td>3</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>
+
